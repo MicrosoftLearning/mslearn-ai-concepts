@@ -78,5 +78,7 @@ Let's start by using an AI assistant to write code.
 
 In this exercise, you explored an AI-assisted coding environment and used it to generate code.
 
-The examples used in this exercise are simple, but show how Ai assistence can simplify programming by generating or explaining code.
+The examples used in this exercise are simple, but show how AI assistence can simplify programming by generating or explaining code.
+
+More comprehensive AI-assisted coding support is available in [GitHub Copilot](https://github.com/features/copilot){:target="_blank"}, which is available as a standalone application, a command line tool, or integrated into Visual Studio Code.
 
