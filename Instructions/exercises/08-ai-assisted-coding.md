@@ -1,0 +1,82 @@
+---
+lab:
+  title: Explore AI-assisted coding
+  description: Use an AI model to generate code.
+  duration: 15
+  level: 100
+  islab: true
+---
+
+# Explore AI-assisted coding
+
+![Image of Anton.](./media/anton-icon.png)<br/>**Hi, I'm Anton.**<br/>I'll be here to help you with hints and tips as you work through this lab.
+
+In this exercise, you'll use a simple browser-based Python editor with integrated AI chat support to analyze and generate code.
+
+To complete this exercise, you need a modern browser on a computer with sufficient hardware resources to load and run the models used by the *Code AId* app. On older or low-spec computers, the app may run very slowly or experience errors.
+
+> **Minimum spec**
+> - 64-bit CPU, 8 cores
+> - GPU (recommended)
+> - 8+ GB system RAM (16 GB recommended)
+> - Enough storage to cache ~300MB–800MB model assets
+> - Latest Chrome / Edge / Firefox with WASM SIMD enabled/available (WebGPU support is recommended; a WASM-based fallback is provided)
+
+This exercise should take approximately **15** minutes to complete.
+
+## Use AI to generate code
+
+Let's start by using an AI assistant to write code.
+
+1. In a web browser, open the **[Code AId](https://microsoftlearning.github.io/ai-apps/code-aid/){:target="_blank"}** app at `https://microsoftlearning.github.io/ai-apps/code-aid/`.
+1. In the **AI Assistant** pane, use the **Load AI model** button to load the AI model. Wait for it to download and initialize.
+
+    The first time you download a model, it may take a few minutes. Subsequent downloads will be faster. When ready, the Code AId app looks like this:
+
+    ![Screenshot of the chat playground.](./media/code-aid.png)
+
+    > ![Image of Anton.](./media/anton-icon.png)<br>**Tip**: You can switch between *light* and *dark* themes using the &#x263E; button at the top right.
+
+1. In the **AI Assistant** pane, enter the following prompt:
+
+    ```
+   Write code for a "Bill Splitter" script that prompts the user for a bill total and the number of people splitting it, and calculates the amount each person should pay.
+    ```
+
+1. Review the response, which should include some generated code.
+
+    ![Screenshot of a prompt and response.](./media/generated-code.png)
+
+    > ![Image of Anton.](./media/anton-icon.png)<br>**Note**: The specific response may vary.
+
+1. In the response, under the generated code, use the **Apply** button to accept the suggested code and copy it to the code editor.
+1. Use the **&#9655; Run** button to run the code in the terminal pane, and enter the appropriate prompts to split a bill amount of 100 between 5 people.
+
+    ![Screenshot of a code being run in the terminal.](./media/code-run.png)
+
+    > ![Image of Anton.](./media/anton-icon.png)<br>**Tip**: If the code fails, prompt the AI assistent with a description of the problem and ask it to fix it.
+
+1. In the **AI Assistant** pane, enter the following prompt:
+
+    ```
+   Add exception handling that displays an appropriate message if the user enters a non-numeric value or a value of 0 for either variable.
+    ```
+
+1. Review the response and apply the code changes. Then run the updated code a few times, testing it with invalid values.
+
+    ![Screenshot of a code with exception handling being run in the terminal.](./media/exception-handling.png)
+
+1. In the **AI Assistant** pane, enter the following prompt:
+
+    ```
+   Explain the code to help me understand how it works.
+    ```
+
+1. Review the response, which should explain the code.
+
+## Summary
+
+In this exercise, you explored an AI-assisted coding environment and used it to generate code.
+
+The examples used in this exercise are simple, but show how Ai assistence can simplify programming by generating or explaining code.
+
