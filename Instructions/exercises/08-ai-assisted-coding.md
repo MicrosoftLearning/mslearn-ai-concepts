@@ -11,6 +11,19 @@ lab:
 
 ![Image of Anton.](./media/anton-icon.png)<br/>**Hi, I'm Anton.**<br/>I'll be here to help you with hints and tips as you work through this lab.
 
+If you want more interactive help, you can chat with me in the *[Ask Anton](https://aka.ms/choose-anton){:target="_blank"}* app.
+
+<details>
+<strong><i><a href="https://aka.ms/choose-anton" target="_blank">Ask Anton</a></i></strong> is a generative AI agent that can answer questions about AI concepts and Microsoft Foundry technologies. It's available in two versions at <code>https://aka.ms/choose-anton</code>:
+<ul>
+<li><strong>Azure-based</strong>: Best experience <i>(requires an Azure subscription and deployment of a model in a Foundry project)</i>.</li>
+<li><strong>Browser-based</strong>: Use a small language model in your browser <i>(reduced functionality - may be slow or work only in "basic" mode in older/lower-spec devices)</i>.</li>
+</ul>
+<blockquote><i>Ask Anton is <u>not</u> a supported Microsoft product or a component of Microsoft Learn or AI Skills Navigator.</i>
+</blockquote>
+</details>
+<hr/>
+
 In this exercise, you'll use a simple browser-based Python editor with integrated AI chat support to analyze and generate code.
 
 To complete this exercise, you need a modern browser on a computer with sufficient hardware resources to load and run the models used by the *Code AId* app. On older or low-spec computers, the app may run very slowly or experience errors.
@@ -80,3 +93,4 @@ In this exercise, you explored an AI-assisted coding environment and used it to 
 
 The examples used in this exercise are simple, but show how AI assistence can help software developers write and analyze code. More comprehensive AI-assisted coding support is available in [GitHub Copilot](https://github.com/features/copilot){:target="_blank"}, which is available as a standalone application, a command line tool, or integrated into Visual Studio Code.
 
+> ![Anton avatar.](./media/anton-icon.png)<br/>If you used the [*Ask Anton*](https://aka.ms/choose-anton){:target="_blank"} app during this lab, we'd love you to [tell us about your experience with it](https://forms.office.com/r/fC0ndfBQeK){:target="_blank"}!
