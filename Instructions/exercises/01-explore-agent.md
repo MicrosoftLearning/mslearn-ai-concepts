@@ -37,7 +37,7 @@ This exercise should take approximately **15** minutes to complete.
 
    ![Screenshot of the Ask Anton loading page.](./media/ask-anton-01.png)
 
-    The first time you download a model, it will take several minutes. Subsequent downloads will be faster.
+    The first time you download a model, it may take several minutes depending on your browser, computer, and network bandwidth. Once downloaded, the model is cached; so subsequent loads will be faster.
 
     If the model takes a long time to load, you can cancel and start in Basic mode. You can switch between available modes at any time in the main application user interface.
 

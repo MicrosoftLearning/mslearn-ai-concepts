@@ -31,7 +31,7 @@ Let's start by using an AI assistant to write code.
 1. In a web browser, open the **[Code AId](https://aka.ms/code-aid){:target="_blank"}** app at `https://aka.ms/code-aid`.
 1. In the **AI Assistant** pane, use the **Load AI model** button to load the AI model. Wait for it to download and initialize.
 
-    The first time you download a model, it may take a few minutes. Subsequent downloads will be faster. When ready, the Code AId app looks like this:
+    The first time you download a model, it may take several minutes depending on your browser, computer, and network bandwidth. Once downloaded, the model is cached; so subsequent loads will be faster. When ready, the Code AId app looks like this:
 
     ![Screenshot of the chat playground.](./media/code-aid.png)
 
@@ -76,9 +76,7 @@ Let's start by using an AI assistant to write code.
 
 ## Summary
 
-In this exercise, you explored an AI-assisted coding environment and used it to generate code.
+In this exercise, you explored an AI-assisted coding environment and used it to generate, modify, and explain code.
 
-The examples used in this exercise are simple, but show how AI assistence can simplify programming by generating or explaining code.
-
-More comprehensive AI-assisted coding support is available in [GitHub Copilot](https://github.com/features/copilot){:target="_blank"}, which is available as a standalone application, a command line tool, or integrated into Visual Studio Code.
+The examples used in this exercise are simple, but show how AI assistence can help software developers write and analyze code. More comprehensive AI-assisted coding support is available in [GitHub Copilot](https://github.com/features/copilot){:target="_blank"}, which is available as a standalone application, a command line tool, or integrated into Visual Studio Code.
 

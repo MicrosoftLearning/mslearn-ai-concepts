@@ -48,7 +48,7 @@ Let's start by using a chat interface to submit prompts to a generative AI model
 1. In a web browser, open the **[Chat Playground](https://aka.ms/chat-playground){:target="_blank"}** at `https://aka.ms/chat-playground`.
 1. Wait for the model to download and initialize.
 
-    > ![Image of Anton.](./media/anton-icon.png)<br>**Tip**: The first time you download a model, it may take a few minutes. Subsequent downloads will be faster.<br/>If the model is taking a *very* long time to load, you can cancel and start in **Basic** mode. You can switch between available models at any time in the main application user interface; but older or low-spec devices may run the Phi model slowly or experience errors.
+    > ![Image of Anton.](./media/anton-icon.png)<br>**Tip**: The first time you download a model, it may take several minutes depending on your browser, computer, and network bandwidth. Once downloaded, the model is cached; so subsequent loads will be faster.<br/>If the model is taking a *very* long time to load, you can cancel and start in **Basic** mode. You can switch between available models at any time in the main application user interface; but older or low-spec devices may run the Phi model slowly or experience errors.
 
 1. In the pane on the left, change the default **Instructions** to:
 
