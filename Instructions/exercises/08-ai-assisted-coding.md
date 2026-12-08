@@ -28,7 +28,7 @@ This exercise should take approximately **15** minutes to complete.
 
 Let's start by using an AI assistant to write code.
 
-1. In a web browser, open the **[Code AId](https://microsoftlearning.github.io/ai-apps/code-aid/){:target="_blank"}** app at `https://microsoftlearning.github.io/ai-apps/code-aid/`.
+1. In a web browser, open the **[Code AId](https://aka.ms/code-aid){:target="_blank"}** app at `https://aka.ms/code-aid`.
 1. In the **AI Assistant** pane, use the **Load AI model** button to load the AI model. Wait for it to download and initialize.
 
     The first time you download a model, it may take a few minutes. Subsequent downloads will be faster. When ready, the Code AId app looks like this:
