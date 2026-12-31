@@ -13,16 +13,14 @@ In this lab, you'll use a simple AI agent named **Ask Anton** to chat about AI c
 
 To complete this lab, you need a modern browser on a computer with sufficient hardware resources to load and run the model used by the AI agent app. On older or low-spec computers, the app may run very slowly or experience errors.
 
-**Minimum spec**
-
-- 64-bit CPU, 8 cores
-- GPU (recommended)
-- 8+ GB system RAM (16 GB recommended)
-- Enough storage to cache ~300MB–800MB model assets
-- Latest Chrome / Edge / Firefox with WASM SIMD enabled/available (WebGPU support is recommended; a WASM-based fallback is provided)
-- Audio hardware (mic and speaker) required for speech functionality
-
-If your computer does not meet these requirements, the model may not run successfully. However, the app does support a failsafe "Basic" mode in which no model is used; which you may be able to use.
+> **Minimum spec**<br/>If your computer does not meet these requirements, the AI model may not run successfully. However, the app does support a failsafe *Basic* mode in which no model is used; which provides simpler, but faster responses.<br/>
+>
+> - 64-bit CPU, 8 cores
+> - GPU (recommended)
+> - 8+ GB system RAM (16 GB recommended)
+> - Enough storage to cache ~300MB–800MB model assets
+> - Latest Chrome / Edge / Firefox with WASM SIMD enabled/available (WebGPU support is recommended; a WASM-based fallback is provided)
+> - Audio hardware (mic and speaker) required for speech functionality<br/><br/>In the interests of setting realistic expectations, the small language model used in the app does not match the capabilities of a frontier AI model, and the performance of the application is likely to be subsantially slower than cutting edge AI assistants like Microsoft Copilot. These definciencies are deliberate tradeoffs to allow the use of a local model with no requirement for a cloud subscription or locally installed application.
 
 This exercise should take approximately **15** minutes to complete.
 
@@ -30,7 +28,7 @@ This exercise should take approximately **15** minutes to complete.
 
 **Ask Anton** is a simple example of an AI agent that provides a chat interface for learning about AI concepts.
 
-> **Note**: Ask Anton is provided solely as a simple example of a chat-based agent for this exercise. It is not a component of the Microsoft Learn or AI Skills Navigator platform, nor is it a supported Microsoft product or service.<br><br>If your browser supports WebGPU, Ask Anton uses the *Microsoft Phi 4 Mini* model running on your computer's GPU. If not, the model runs on CPU - with reduced response-generation quality. If *that* fails, a basic mode with no model and responses retrieved from a built-in knowledge base is activated. Performance may vary depending on the available memory in your computer and your network bandwidth to download the model.
+> **Note**: Ask Anton is provided solely as a simple example of a chat-based agent for this exercise. It is not a component of the Microsoft Learn or AI Skills Navigator platform, nor is it a supported Microsoft product or service.<br><br>If your browser supports WebGPU, Ask Anton uses the *Microsoft Phi 4 Mini* model running on your computer's GPU. If not, the model runs on CPU - with reduced response-generation quality. If *that* fails, a basic mode with no model and responses retrieved from a built-in knowledge base is activated. Performance may vary depending on the available memory in your computer and your network bandwidth to download the model.<br/><br/>In the interests of setting realistic expectations, the small language model used in the app does not match the capabilities of a frontier AI model, and the performance of the application is likely to be subsantially slower than cutting edge AI assistants like Microsoft Copilot. These definciencies are deliberate tradeoffs to allow the use of a local model with no requirement for a cloud subscription or locally installed application.
 
 1. In a web browser, open the **[Ask Anton](https://aka.ms/ask-anton){:target="_blank"}** at `https://aka.ms/ask-anton`.
 1. Wait for the model to download and initialize.

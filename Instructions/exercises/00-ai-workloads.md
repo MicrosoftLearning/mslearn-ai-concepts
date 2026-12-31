@@ -35,7 +35,7 @@ To complete this lab, you need a modern browser on a computer with sufficient ha
 > - 8+ GB system RAM (16 GB recommended)
 > - Enough storage to cache ~300MB–800MB model assets
 > - Latest Chrome / Edge / Firefox with WASM SIMD enabled/available (WebGPU support is recommended; a WASM-based fallback is provided)
-> - Audio hardware (mic and speaker) required for speech functionality
+> - Audio hardware (mic and speaker) required for speech functionality<br/><br/>In the interests of setting realistic expectations, the small language model used in the app does not match the capabilities of a frontier AI model, and the performance of the application is likely to be subsantially slower than cutting edge AI assistants like Microsoft Copilot. These definciencies are deliberate tradeoffs to allow the use of a local model with no requirement for a cloud subscription or locally installed application.
 
 This exercise should take approximately **15** minutes to complete.
 
@@ -47,9 +47,9 @@ The Computing History agent is a simple example of an AI agent that provides a c
 
 If your browser supports WebGPU, the Computing History Agent uses the *Microsoft Phi 3.5 Mini* language model running on your computer's GPU. If not, the model runs on CPU - with reduced response-generation quality. If *that* fails, a basic mode with no model and responses retrieved from Wikipedia is activated. Performance may vary depending on the available memory in your computer and your network bandwidth to download the model.
 
-1. In a web browser, open the **[Computing History agent](https://aka.ms/computing-history-browser){:target="_blank"}** at `https://aka.ms/computing-history-browser`.
+1. In a new web browser instance, open the **[Computing History agent](https://aka.ms/computing-history-browser){:target="_blank"}** at `https://aka.ms/computing-history-browser`.
 
-    The app downloads and initializes the required *MobileNet* computer vision model and and *Phi 4-mini* model (if supported on your device). The first time you download a model, it may take several minutes depending on your browser, computer, and network bandwidth. Once downloaded, the model is cached; so subsequent loads will be faster.
+    The app downloads and initializes the required *MobileNet* computer vision model and and *Phi 4-mini* model. The first time you download a model, it may take several minutes depending on your browser, computer, and network bandwidth. Once downloaded, the model is cached; so subsequent loads will be faster.
 
    ![Screenshot of the Computing History app loading models.](./media/computing-history.png)
 

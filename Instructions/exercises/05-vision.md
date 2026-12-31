@@ -33,7 +33,7 @@ To complete this lab, you need a modern browser on a computer with sufficient ha
 > - 8+ GB system RAM (16 GB recommended)
 > - Enough storage to cache ~300MB–800MB model assets
 > - Latest Chrome / Edge / Firefox with WASM SIMD enabled/available (WebGPU support is recommended; a WASM-based fallback is provided)
-> - Audio hardware (mic and speaker) required for speech functionality
+> - Audio hardware (mic and speaker) required for speech functionality<br/><br/>In the interests of setting realistic expectations, the small language model used in the app does not match the capabilities of a frontier AI model, and the performance of the application is likely to be subsantially slower than cutting edge tools like Microsoft Foundry. These definciencies are deliberate tradeoffs to allow the use of a local model with no requirement for a cloud subscription or locally installed application.
 
 This exercise should take approximately **15** minutes to complete.
 
